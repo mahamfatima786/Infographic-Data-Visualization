@@ -16,7 +16,6 @@ Visual representation of rising temperatures, sea level increase, carbon emissio
 - Carbon emission by countries
 - Future impact projections
 
-**Folder:** `01-Climate-Change`
 
 ---
 
@@ -29,7 +28,6 @@ An awareness-based infographic highlighting mental health statistics among youth
 - Common symptoms & solutions
 - Global comparison
 
-**Folder:** `02-Mental-Health`
 
 ---
 
@@ -42,7 +40,6 @@ A visually strong infographic showing how plastic enters the ocean, its impact o
 - Marine life impact
 - Top contributing countries
 
-**Folder:** `03-Plastic-Pollution`
 
 ---
 
@@ -55,7 +52,6 @@ Modern and trendy data visualization of daily screen time, platform usage, and g
 - Gen Z vs Millennials comparison
 - Addiction statistics
 
-**Folder:** `04-Social-Media-Trends`
 
 ---
 
@@ -68,7 +64,6 @@ Educational infographic on global food waste, country-wise comparison, and pract
 - Causes of food waste
 - Possible solutions
 
-**Folder:** `05-Food-Waste`
 
 ---
 
