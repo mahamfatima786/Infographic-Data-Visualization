@@ -79,7 +79,7 @@ Educational infographic on global food waste, country-wise comparison, and pract
 
 ## Tools Used
 
-- Adobe Illustrator / Photoshop / Figma (mention jo aapne use kiya)
+- Adobe Illustrator / Photoshop / Figma 
 - Data research from reliable sources
 
 ---
